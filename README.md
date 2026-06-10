@@ -35,3 +35,4 @@ Functions:
 - `random_hex()` — returns `#rrggbb`
 - `random_rgb()` — returns `rgb(r, g, b)`
 - `random_hsl()` — returns `hsl(h, s%, l%)`
+# djsncs
