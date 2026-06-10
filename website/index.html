@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Random Color Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Random Color Generator</h1>
+    <p>Πάτησε το κουμπί για να δημιουργήσεις τυχαίο χρώμα.</p>
+
+    <div class="color-card" id="colorCard">
+      <span id="colorValue">#ffffff</span>
+    </div>
+
+    <div class="controls">
+      <button id="generateBtn">Νέο χρώμα</button>
+      <button id="copyBtn">Αντιγραφή</button>
+    </div>
+
+    <div class="formats">
+      <div><strong>Hex:</strong> <span id="hexValue">#ffffff</span></div>
+      <div><strong>RGB:</strong> <span id="rgbValue">rgb(255, 255, 255)</span></div>
+      <div><strong>HSL:</strong> <span id="hslValue">hsl(0, 0%, 100%)</span></div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
